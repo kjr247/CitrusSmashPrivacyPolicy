@@ -1,0 +1,82 @@
+Privacy Policy
+
+Last updated: May 15, 2026
+
+This Privacy Policy describes how Citrus Smash (“the Game”, “we”, “our”, or “us”) collects, uses, and shares information when you use our mobile application and related services.
+
+Information We Collect
+
+Depending on the features used within the Game, we and our third-party service providers may collect certain information, including:
+
+Device information
+Operating system version
+Gameplay activity and usage statistics
+Crash reports and diagnostic data
+Advertising identifiers
+In-app purchase transaction information
+General analytics and performance data
+Cloud save or account-related information if such features are enabled in the future
+
+We do not intentionally collect personally identifying information unless voluntarily provided by the user through support requests, account systems, or future optional features.
+
+Third-Party Services
+
+The Game may use third-party services that may collect information in accordance with their own privacy policies, including but not limited to:
+
+Unity Technologies
+Google Play Services
+Google Play Billing
+
+Third-party services may use cookies, SDKs, device identifiers, or similar technologies for analytics, fraud prevention, service operation, advertising, and functionality.
+
+In-App Purchases
+
+The Game may offer optional virtual items, currency, subscriptions, battle passes, or other digital content through platform providers such as Google Play. Payment transactions are processed by the platform provider and not by us directly.
+
+Advertising
+
+The Game may display advertisements provided by third-party advertising partners. These providers may use advertising identifiers and similar technologies to provide personalized or non-personalized advertisements depending on platform settings and regional requirements.
+
+Data Usage
+
+Information collected may be used to:
+
+Operate and maintain the Game
+Improve gameplay experience and stability
+Analyze performance and usage trends
+Prevent fraud, abuse, or unauthorized activity
+Deliver advertisements and monetization features
+Process purchases and entitlements
+Support future online or cloud-based functionality
+Data Retention
+
+Information may be retained for as long as reasonably necessary to operate, improve, secure, and support the Game and related services.
+
+Children's Privacy
+
+The Game is not directed toward children under the age required by applicable law without parental consent where required. Parents or guardians who believe information may have been provided by a child may contact us to request review or deletion where applicable.
+
+Security
+
+We take reasonable measures intended to help protect information associated with the Game. However, no method of electronic storage or transmission is completely secure.
+
+International Users
+
+The Game and related services may be operated and processed in countries outside of your local jurisdiction.
+
+Your Rights
+
+Depending on your region, applicable laws may provide users with certain rights regarding access, correction, deletion, restriction, objection, or portability of information.
+
+Users may also manage certain permissions, advertising settings, and app permissions through their device or platform settings.
+
+Changes to This Privacy Policy
+
+We may update or modify this Privacy Policy at any time without prior notice. Continued use of the Game after changes become effective constitutes acceptance of the updated policy.
+
+Contact
+
+For questions regarding this Privacy Policy, contact:
+
+kjr247.tripletap@gmail.com
+
