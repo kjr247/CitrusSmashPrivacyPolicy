@@ -33,6 +33,13 @@ In-App Purchases
 
 The Game may offer optional virtual items, currency, subscriptions, battle passes, or other digital content through platform providers such as Google Play. Payment transactions are processed by the platform provider and not by us directly.
 
+Device or other IDs for app functionality (purchases), shared with Google/Unity as applicable.
+
+Device or other IDs — Collected (and likely Shared)
+Purpose: App functionality (in-app purchases / fraud prevention); possibly Analytics (Unity IAP diagnostics)
+Shared with: Google (billing); Unity (IAP/services telemetry if observed)
+Ephemeral vs required: installation/billing identifiers are typically not optional for those features
+
 Advertising
 
 The Game may display advertisements provided by third-party advertising partners. These providers may use advertising identifiers and similar technologies to provide personalized or non-personalized advertisements depending on platform settings and regional requirements.
